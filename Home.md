@@ -1,1 +1,1 @@
-Welcome to the giosk-be wiki!
+안녕하세요. 운기조식 기오스크에 오신걸 환영합니다.
